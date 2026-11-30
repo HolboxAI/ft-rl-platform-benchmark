@@ -1,0 +1,110 @@
+{
+ "128": {
+  "prompt_len": 128,
+  "audio_tokens": 113,
+  "encoder_max_rel_diff": 4.529405941866571e-06,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.4340597093105316,
+  "merge_equal": true,
+  "logits_max_rel_diff": 1.5544555935775861e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 4.3
+ },
+ "256": {
+  "prompt_len": 256,
+  "audio_tokens": 241,
+  "encoder_max_rel_diff": 5.1100982091156766e-05,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.9029797911643982,
+  "merge_equal": true,
+  "logits_max_rel_diff": 3.4201102607767098e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 7.5
+ },
+ "1024": {
+  "prompt_len": 1024,
+  "audio_tokens": 1009,
+  "encoder_max_rel_diff": 7.857734090066515e-06,
+  "unmasked_encoder_max_rel_diff_from_windowed": 1.0568541288375854,
+  "merge_equal": true,
+  "logits_max_rel_diff": 2.0708566808025353e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 35.9
+ },
+ "512": {
+  "prompt_len": 512,
+  "audio_tokens": 497,
+  "encoder_max_rel_diff": 3.354125055921031e-06,
+  "unmasked_encoder_max_rel_diff_from_windowed": 1.0543992519378662,
+  "merge_equal": true,
+  "logits_max_rel_diff": 2.0363827388791833e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 15.9
+ },
+ "1792": {
+  "prompt_len": 1792,
+  "audio_tokens": 1777,
+  "encoder_max_rel_diff": 1.3012377166887745e-05,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.9880446791648865,
+  "merge_equal": true,
+  "logits_max_rel_diff": 3.0708429221704137e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 72.5
+ },
+ "1920": {
+  "prompt_len": 1920,
+  "audio_tokens": 1905,
+  "encoder_max_rel_diff": 1.279459502256941e-05,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.9689185619354248,
+  "merge_equal": true,
+  "logits_max_rel_diff": 2.1883026875002543e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 80.1
+ },
+ "2048": {
+  "prompt_len": 2048,
+  "audio_tokens": 2033,
+  "encoder_max_rel_diff": 1.2794601389032323e-05,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.9712115526199341,
+  "merge_equal": true,
+  "logits_max_rel_diff": 2.478941723893513e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 87.5
+ },
+ "2176": {
+  "prompt_len": 2176,
+  "audio_tokens": 2161,
+  "encoder_max_rel_diff": 1.2794595932064112e-05,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.9709003567695618,
+  "merge_equal": true,
+  "logits_max_rel_diff": 2.214802179878461e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 95.8
+ },
+ "4096": {
+  "prompt_len": 4096,
+  "audio_tokens": 4081,
+  "encoder_max_rel_diff": 1.1355660717526916e-05,
+  "unmasked_encoder_max_rel_diff_from_windowed": 0.9802652597427368,
+  "merge_equal": true,
+  "logits_max_rel_diff": 2.3598101961397333e-06,
+  "same_first_token": true,
+  "top10_overlap": 10,
+  "first_token": "language",
+  "seconds": 271.6
+ }
+}
