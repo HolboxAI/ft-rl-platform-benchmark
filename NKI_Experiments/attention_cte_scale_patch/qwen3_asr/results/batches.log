@@ -1,0 +1,53 @@
+/home/ubuntu/work/before/src/nkilib_src/nkilib/core/attention/attention_cte.py: OK
+/home/ubuntu/work/after/src/nkilib_src/nkilib/core/attention/attention_cte.py: OK
+04:54:32 batch 1 started 14 processes
+05:02:42 batch 1 compiled in 490 s; measuring one at a time
+05:02:46 before_512_r1 exit=0 RESULT 512 nki compile_s 170 decoder_ttft_ms 13.54 asr_ttft_ms 45.28 encoder_ms 31.56 feature_ms 4.0
+05:02:52 after_512_r1 exit=0 RESULT 512 nki compile_s 172 decoder_ttft_ms 13.48 asr_ttft_ms 45.35 encoder_ms 31.63 feature_ms 3.8
+05:03:00 before_1024_r1 exit=0 RESULT 1024 nki compile_s 263 decoder_ttft_ms 22.17 asr_ttft_ms 83.52 encoder_ms 61.17 feature_ms 6.5
+05:03:08 after_1024_r1 exit=0 RESULT 1024 nki compile_s 262 decoder_ttft_ms 21.92 asr_ttft_ms 83.23 encoder_ms 61.10 feature_ms 5.9
+05:03:18 before_1792_r1 exit=0 RESULT 1792 nki compile_s 269 decoder_ttft_ms 34.81 asr_ttft_ms 140.03 encoder_ms 105.01 feature_ms 19.5
+05:03:28 after_1792_r1 exit=0 RESULT 1792 nki compile_s 267 decoder_ttft_ms 35.01 asr_ttft_ms 140.10 encoder_ms 104.90 feature_ms 18.1
+05:03:38 before_1920_r1 exit=0 RESULT 1920 nki compile_s 289 decoder_ttft_ms 39.64 asr_ttft_ms 151.78 encoder_ms 111.92 feature_ms 21.5
+05:03:50 after_1920_r1 exit=0 RESULT 1920 nki compile_s 290 decoder_ttft_ms 39.51 asr_ttft_ms 151.66 encoder_ms 111.96 feature_ms 20.2
+05:04:00 before_2048_r1 exit=0 RESULT 2048 nki compile_s 314 decoder_ttft_ms 37.35 asr_ttft_ms 151.93 encoder_ms 114.38 feature_ms 19.8
+05:04:10 after_2048_r1 exit=0 RESULT 2048 nki compile_s 312 decoder_ttft_ms 37.47 asr_ttft_ms 152.01 encoder_ms 114.38 feature_ms 20.0
+05:04:22 before_2176_r1 exit=0 RESULT 2176 nki compile_s 336 decoder_ttft_ms 47.47 asr_ttft_ms 170.34 encoder_ms 122.73 feature_ms 25.6
+05:04:34 after_2176_r1 exit=0 RESULT 2176 nki compile_s 333 decoder_ttft_ms 47.05 asr_ttft_ms 169.90 encoder_ms 122.74 feature_ms 26.8
+05:04:52 before_4096_r1 exit=0 RESULT 4096 nki compile_s 464 decoder_ttft_ms 96.13 asr_ttft_ms 312.50 encoder_ms 216.15 feature_ms 58.3
+05:05:10 after_4096_r1 exit=0 RESULT 4096 nki compile_s 471 decoder_ttft_ms 94.65 asr_ttft_ms 310.81 encoder_ms 216.00 feature_ms 61.7
+BATCH_DONE 1
+05:05:11 batch 2 started 14 processes
+05:06:51 batch 2 compiled in 101 s; measuring one at a time
+05:06:57 after_512_r2 exit=0 RESULT 512 nki compile_s 23 decoder_ttft_ms 13.54 asr_ttft_ms 45.35 encoder_ms 31.64 feature_ms 4.3
+05:07:03 before_512_r2 exit=0 RESULT 512 nki compile_s 22 decoder_ttft_ms 13.54 asr_ttft_ms 45.31 encoder_ms 31.57 feature_ms 3.9
+05:07:09 after_1024_r2 exit=0 RESULT 1024 nki compile_s 31 decoder_ttft_ms 22.00 asr_ttft_ms 83.36 encoder_ms 61.20 feature_ms 5.8
+05:07:17 before_1024_r2 exit=0 RESULT 1024 nki compile_s 32 decoder_ttft_ms 22.07 asr_ttft_ms 83.46 encoder_ms 61.15 feature_ms 5.8
+05:07:27 after_1792_r2 exit=0 RESULT 1792 nki compile_s 45 decoder_ttft_ms 34.22 asr_ttft_ms 139.26 encoder_ms 104.87 feature_ms 18.9
+05:07:37 before_1792_r2 exit=0 RESULT 1792 nki compile_s 45 decoder_ttft_ms 34.19 asr_ttft_ms 139.21 encoder_ms 104.82 feature_ms 18.6
+05:07:47 after_1920_r2 exit=0 RESULT 1920 nki compile_s 47 decoder_ttft_ms 39.58 asr_ttft_ms 151.75 encoder_ms 111.98 feature_ms 20.9
+05:07:57 before_1920_r2 exit=0 RESULT 1920 nki compile_s 47 decoder_ttft_ms 39.54 asr_ttft_ms 151.64 encoder_ms 111.97 feature_ms 19.0
+05:08:07 after_2048_r2 exit=0 RESULT 2048 nki compile_s 49 decoder_ttft_ms 38.35 asr_ttft_ms 153.08 encoder_ms 114.51 feature_ms 19.3
+05:08:17 before_2048_r2 exit=0 RESULT 2048 nki compile_s 49 decoder_ttft_ms 37.30 asr_ttft_ms 151.85 encoder_ms 114.37 feature_ms 18.9
+05:08:29 after_2176_r2 exit=0 RESULT 2176 nki compile_s 53 decoder_ttft_ms 47.20 asr_ttft_ms 170.03 encoder_ms 122.70 feature_ms 24.0
+05:08:41 before_2176_r2 exit=0 RESULT 2176 nki compile_s 52 decoder_ttft_ms 47.16 asr_ttft_ms 169.95 encoder_ms 122.57 feature_ms 23.6
+05:08:59 after_4096_r2 exit=0 RESULT 4096 nki compile_s 82 decoder_ttft_ms 94.49 asr_ttft_ms 310.73 encoder_ms 216.04 feature_ms 58.1
+05:09:17 before_4096_r2 exit=0 RESULT 4096 nki compile_s 84 decoder_ttft_ms 95.94 asr_ttft_ms 311.73 encoder_ms 216.17 feature_ms 56.9
+BATCH_DONE 2
+05:09:17 batch 3 started 14 processes
+05:11:02 batch 3 compiled in 105 s; measuring one at a time
+05:11:08 before_512_r3 exit=0 RESULT 512 nki compile_s 22 decoder_ttft_ms 13.59 asr_ttft_ms 45.27 encoder_ms 31.52 feature_ms 3.7
+05:11:12 after_512_r3 exit=0 RESULT 512 nki compile_s 22 decoder_ttft_ms 13.49 asr_ttft_ms 45.22 encoder_ms 31.52 feature_ms 3.7
+05:11:20 before_1024_r3 exit=0 RESULT 1024 nki compile_s 31 decoder_ttft_ms 22.11 asr_ttft_ms 83.39 encoder_ms 61.10 feature_ms 6.8
+05:11:28 after_1024_r3 exit=0 RESULT 1024 nki compile_s 32 decoder_ttft_ms 22.53 asr_ttft_ms 84.07 encoder_ms 61.28 feature_ms 5.8
+05:11:38 before_1792_r3 exit=0 RESULT 1792 nki compile_s 45 decoder_ttft_ms 34.20 asr_ttft_ms 139.20 encoder_ms 104.80 feature_ms 18.9
+05:11:48 after_1792_r3 exit=0 RESULT 1792 nki compile_s 45 decoder_ttft_ms 34.25 asr_ttft_ms 139.30 encoder_ms 104.86 feature_ms 16.6
+05:12:00 before_1920_r3 exit=0 RESULT 1920 nki compile_s 48 decoder_ttft_ms 40.05 asr_ttft_ms 152.40 encoder_ms 112.12 feature_ms 19.3
+05:12:10 after_1920_r3 exit=0 RESULT 1920 nki compile_s 47 decoder_ttft_ms 40.33 asr_ttft_ms 152.62 encoder_ms 112.12 feature_ms 19.4
+05:12:20 before_2048_r3 exit=0 RESULT 2048 nki compile_s 49 decoder_ttft_ms 37.38 asr_ttft_ms 151.92 encoder_ms 114.36 feature_ms 18.1
+05:12:30 after_2048_r3 exit=0 RESULT 2048 nki compile_s 50 decoder_ttft_ms 38.08 asr_ttft_ms 152.81 encoder_ms 114.49 feature_ms 20.7
+05:12:42 before_2176_r3 exit=0 RESULT 2176 nki compile_s 51 decoder_ttft_ms 47.38 asr_ttft_ms 170.18 encoder_ms 122.62 feature_ms 19.6
+05:12:54 after_2176_r3 exit=0 RESULT 2176 nki compile_s 51 decoder_ttft_ms 47.06 asr_ttft_ms 169.92 encoder_ms 122.68 feature_ms 22.9
+05:13:12 before_4096_r3 exit=0 RESULT 4096 nki compile_s 84 decoder_ttft_ms 95.51 asr_ttft_ms 311.71 encoder_ms 216.03 feature_ms 58.1
+05:13:30 after_4096_r3 exit=0 RESULT 4096 nki compile_s 82 decoder_ttft_ms 94.55 asr_ttft_ms 310.73 encoder_ms 216.03 feature_ms 59.9
+BATCH_DONE 3

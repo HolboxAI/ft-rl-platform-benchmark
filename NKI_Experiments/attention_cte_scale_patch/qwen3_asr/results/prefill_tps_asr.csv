@@ -1,0 +1,8 @@
+prompt_len,pairs,before_ttft_ms,after_ttft_ms,before_prefill_tps,after_prefill_tps,tps_change_pct,paired_tps_change_min_pct,paired_tps_change_max_pct,output_check
+512,3,45.273,45.34,11309,11293,-0.15,-0.15,0.11,pass
+1024,3,83.457,83.359,12270,12284,0.12,-0.79,0.35,pass
+1792,3,139.206,139.294,12873,12865,-0.06,-0.07,-0.03,pass
+1920,3,151.774,151.745,12650,12653,0.02,-0.14,0.08,pass
+2048,3,151.92,152.8,13481,13403,-0.58,-0.8,-0.05,"FAIL: wrong output, timing not valid"
+2176,3,170.17,169.912,12787,12807,0.15,-0.04,0.26,"FAIL: wrong output, timing not valid"
+4096,3,311.726,310.729,13140,13182,0.32,0.32,0.55,pass

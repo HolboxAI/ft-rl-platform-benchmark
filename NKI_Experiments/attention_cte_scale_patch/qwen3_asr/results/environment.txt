@@ -1,0 +1,11 @@
+Mon Nov 30 04:16:30 UTC 2026
+7.0.0-1014-aws
+neuronx-cc                               2.28.7631.0+8f7b0cf5
+nki                                      0.7.0+37713544100.gfede04bb
+numpy                                    2.5.4
+torch                                    2.14.0+cpu
+torch-neuronx                            2.14.3.0.1+b1b6c66          /source-repos/aws_neuronx_venv_torch_neuronx_2_14_0/torch-neuronx
+transformers 4.57.6
+f977211f0eda3c3aa1cf2468b2ded516d136bfb2353da44d1d575b9b57751398  /home/ubuntu/work/before/src/nkilib_src/nkilib/core/attention/attention_cte.py
+49ece4c8705a7939edba2704d6905ba8bfa5a4bf2fa7d65f7f2806ec23cc9692  /home/ubuntu/work/after/src/nkilib_src/nkilib/core/attention/attention_cte.py
+79d6cbd4c98c7bbffe9db2edac07f56cd6637d0d5944b27f6c2b8353840323ea  /home/ubuntu/model/model.safetensors
